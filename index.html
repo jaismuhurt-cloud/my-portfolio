@@ -43,7 +43,7 @@
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="has-sidebar">
+<body>
 
   <!-- Subtle Interactive Neural Network Background Canvas -->
   <canvas id="neuralCanvas" class="neural-canvas"></canvas>
@@ -52,118 +52,89 @@
   <div class="ambient-glow glow-top" aria-hidden="true"></div>
   <div class="ambient-glow glow-bottom" aria-hidden="true"></div>
 
-  <!-- Mobile Top Header Bar (Visible on <= 991px) -->
-  <header class="mobile-header">
-    <div class="mobile-header-inner">
-      <button id="mobileSidebarToggle" class="mobile-toggle-btn" aria-label="Toggle navigation menu">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </button>
-      <a href="#home" class="mobile-brand">
+  <!-- ==================== TOP NAVIGATION BAR ==================== -->
+  <header id="topNavbar" class="top-navbar" aria-label="Main Navigation">
+    <div class="nav-container">
+      
+      <!-- Brand Logo / Monogram -->
+      <a href="#home" class="nav-brand" aria-label="Muhurt Jaiswal Home">
         <span class="brand-monogram">MJ</span>
         <span class="brand-name">Muhurt Jaiswal<span class="brand-dot">.</span></span>
       </a>
-      <a href="#contact" class="btn btn-sm btn-nav-cta btn-glow" aria-label="Contact Muhurt">
-        <i class="fa-solid fa-paper-plane"></i>
-      </a>
+
+      <!-- Desktop & Mobile Navigation Links -->
+      <nav class="nav-menu" id="navMenu" aria-label="Navigation Links">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active" title="Home">
+              <i class="fa-solid fa-house"></i>
+              <span class="nav-text">Home</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link" title="About">
+              <i class="fa-solid fa-user-astronaut"></i>
+              <span class="nav-text">About</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#skills" class="nav-link" title="Skills">
+              <i class="fa-solid fa-microchip"></i>
+              <span class="nav-text">Skills</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link" title="Projects">
+              <i class="fa-solid fa-folder-open"></i>
+              <span class="nav-text">Projects</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#certifications" class="nav-link" title="Certifications">
+              <i class="fa-solid fa-award"></i>
+              <span class="nav-text">Certifications</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#upcoming-projects" class="nav-link" title="Upcoming Projects">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+              <span class="nav-text">Upcoming Projects</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#education" class="nav-link" title="Education">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span class="nav-text">Education</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link" title="Contact">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span class="nav-text">Contact</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Right Navbar Actions & Mobile Toggle -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-sm btn-primary btn-glow btn-nav-cta" title="Let's Connect">
+          <span>Let's Connect</span>
+          <i class="fa-solid fa-paper-plane"></i>
+        </a>
+
+        <button id="mobileNavToggle" class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+
     </div>
   </header>
 
   <!-- Mobile Backdrop Overlay -->
-  <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
-
-  <!-- ==================== FIXED / COLLAPSIBLE LEFT SIDEBAR ==================== -->
-  <aside id="sidebar" class="sidebar" aria-label="Main Navigation">
-    <div class="sidebar-header">
-      <a href="#home" class="sidebar-brand" aria-label="Muhurt Jaiswal Home">
-        <span class="brand-monogram">MJ</span>
-        <span class="brand-name">Muhurt Jaiswal<span class="brand-dot">.</span></span>
-      </a>
-      <button id="sidebarCollapseBtn" class="sidebar-collapse-btn" aria-label="Toggle Sidebar" title="Collapse / Expand Sidebar">
-        <i class="fa-solid fa-chevron-left collapse-icon"></i>
-      </button>
-    </div>
-
-    <!-- Sidebar Navigation Links -->
-    <nav class="sidebar-nav">
-      <ul class="sidebar-list">
-        <li class="sidebar-item">
-          <a href="#home" class="sidebar-link active" title="Home">
-            <i class="fa-solid fa-house"></i>
-            <span class="nav-text">Home</span>
-          </a>
-        </li>
-        <li class="sidebar-item">
-          <a href="#about" class="sidebar-link" title="About">
-            <i class="fa-solid fa-user-astronaut"></i>
-            <span class="nav-text">About</span>
-          </a>
-        </li>
-        <li class="sidebar-item">
-          <a href="#skills" class="sidebar-link" title="Skills">
-            <i class="fa-solid fa-microchip"></i>
-            <span class="nav-text">Skills</span>
-          </a>
-        </li>
-        <li class="sidebar-item">
-          <a href="#projects" class="sidebar-link" title="Projects">
-            <i class="fa-solid fa-folder-open"></i>
-            <span class="nav-text">Projects</span>
-          </a>
-        </li>
-        <li class="sidebar-item">
-          <a href="#certifications" class="sidebar-link" title="Certifications">
-            <i class="fa-solid fa-award"></i>
-            <span class="nav-text">Certifications</span>
-          </a>
-        </li>
-        <li class="sidebar-item">
-          <a href="#upcoming-projects" class="sidebar-link" title="Upcoming Projects">
-            <i class="fa-solid fa-clock-rotate-left"></i>
-            <span class="nav-text">Upcoming Projects</span>
-          </a>
-        </li>
-        <li class="sidebar-item">
-          <a href="#education" class="sidebar-link" title="Education">
-            <i class="fa-solid fa-graduation-cap"></i>
-            <span class="nav-text">Education</span>
-          </a>
-        </li>
-        <li class="sidebar-item">
-          <a href="#contact" class="sidebar-link" title="Contact">
-            <i class="fa-solid fa-paper-plane"></i>
-            <span class="nav-text">Contact</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
-
-    <!-- Sidebar Footer Actions & Socials -->
-    <div class="sidebar-footer">
-      <div class="sidebar-status-pill">
-        <span class="status-dot"></span>
-        <span class="status-text">Available for Internships</span>
-      </div>
-
-      <a href="#contact" class="btn btn-sidebar-cta btn-glow" title="Let's Connect">
-        <span class="cta-text">Let's Connect</span>
-        <i class="fa-solid fa-arrow-right-long"></i>
-      </a>
-
-      <div class="sidebar-socials">
-        <a href="https://github.com/jaismuhurt-cloud" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile" title="GitHub">
-          <i class="fa-brands fa-github"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/muhurt-jaiswal-a20527388/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile" title="LinkedIn">
-          <i class="fa-brands fa-linkedin-in"></i>
-        </a>
-        <a href="mailto:jaismuhurt@gmail.com" class="social-icon" aria-label="Send Email" title="Email">
-          <i class="fa-solid fa-envelope"></i>
-        </a>
-      </div>
-    </div>
-  </aside>
+  <div id="navBackdrop" class="nav-backdrop" aria-hidden="true"></div>
 
   <!-- ==================== MAIN CONTENT WRAPPER ==================== -->
   <div id="contentWrapper" class="content-wrapper">
@@ -375,6 +346,23 @@
               </div>
 
             </div>
+
+            <!-- Quick Connect Vertical QR Scanner Card (Clickable on Desktop & Scannable on Mobile) -->
+            <a href="connect.html" class="hero-qr-card glass-panel" title="Click or Scan to view Muhurt's Personal Profile" aria-label="Scan or Click QR Code to view Muhurt's Personal Profile">
+              <div class="qr-code-wrapper">
+                <div id="heroQrContainer" class="qr-image-box">
+                  <img src="assets/images/connect-qr.svg" alt="QR Code - Scan to Know More" class="qr-code-svg" width="150" height="150">
+                </div>
+              </div>
+              <div class="qr-card-info">
+                <span class="qr-title">Scan to Know More</span>
+                <span class="qr-hint">
+                  <i class="fa-solid fa-arrow-pointer"></i>
+                  <span>or click to open</span>
+                </span>
+              </div>
+            </a>
+
           </div>
 
         </div>
@@ -1438,7 +1426,8 @@
     </div>
   </div>
 
-  <!-- Vanilla JavaScript File -->
+  <!-- QR Code Generator & Main Script -->
+  <script src="js/qrcode-generator.js"></script>
   <script src="js/script.js"></script>
   <script>
     // Ensure rotating hero tagline is initialized immediately

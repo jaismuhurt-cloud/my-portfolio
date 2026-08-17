@@ -121,70 +121,78 @@ function initPortfolio() {
     animate();
   }
 
-  // ==================== 2. LEFT SIDEBAR NAVIGATION & COLLAPSE ====================
-  const sidebar = document.getElementById('sidebar');
-  const sidebarCollapseBtn = document.getElementById('sidebarCollapseBtn');
-  const mobileSidebarToggle = document.getElementById('mobileSidebarToggle');
-  const sidebarBackdrop = document.getElementById('sidebarBackdrop');
-  const sidebarLinks = document.querySelectorAll('.sidebar-link');
+  // ==================== 2. TOP NAVBAR NAVIGATION & MOBILE MENU ====================
+  const topNavbar = document.getElementById('topNavbar');
+  const navMenu = document.getElementById('navMenu');
+  const mobileNavToggle = document.getElementById('mobileNavToggle');
+  const navBackdrop = document.getElementById('navBackdrop');
+  const navLinks = document.querySelectorAll('.nav-link');
   const sections = document.querySelectorAll('section[id]');
   const backToTopBtn = document.getElementById('backToTopBtn');
 
-  // Desktop Sidebar Collapse / Expand
-  if (sidebarCollapseBtn) {
-    // Restore collapsed preference if previously chosen
-    if (localStorage.getItem('portfolio_sidebar_collapsed') === 'true') {
-      document.body.classList.add('sidebar-collapsed');
+  // Mobile Menu Toggle
+  function openMobileMenu() {
+    if (navMenu) navMenu.classList.add('mobile-open');
+    if (navBackdrop) navBackdrop.classList.add('active');
+    if (mobileNavToggle) {
+      mobileNavToggle.classList.add('active');
+      mobileNavToggle.setAttribute('aria-expanded', 'true');
     }
-
-    sidebarCollapseBtn.addEventListener('click', () => {
-      document.body.classList.toggle('sidebar-collapsed');
-      const isCollapsed = document.body.classList.contains('sidebar-collapsed');
-      localStorage.setItem('portfolio_sidebar_collapsed', isCollapsed ? 'true' : 'false');
-    });
-  }
-
-  // Mobile Drawer Toggle
-  function openMobileSidebar() {
-    if (sidebar) sidebar.classList.add('mobile-open');
-    if (sidebarBackdrop) sidebarBackdrop.classList.add('active');
-    if (mobileSidebarToggle) mobileSidebarToggle.classList.add('active');
     document.body.style.overflow = 'hidden';
   }
 
-  function closeMobileSidebar() {
-    if (sidebar) sidebar.classList.remove('mobile-open');
-    if (sidebarBackdrop) sidebarBackdrop.classList.remove('active');
-    if (mobileSidebarToggle) mobileSidebarToggle.classList.remove('active');
+  function closeMobileMenu() {
+    if (navMenu) navMenu.classList.remove('mobile-open');
+    if (navBackdrop) navBackdrop.classList.remove('active');
+    if (mobileNavToggle) {
+      mobileNavToggle.classList.remove('active');
+      mobileNavToggle.setAttribute('aria-expanded', 'false');
+    }
     document.body.style.overflow = '';
   }
 
-  if (mobileSidebarToggle) {
-    mobileSidebarToggle.addEventListener('click', () => {
-      if (sidebar && sidebar.classList.contains('mobile-open')) {
-        closeMobileSidebar();
+  if (mobileNavToggle) {
+    mobileNavToggle.addEventListener('click', () => {
+      if (navMenu && navMenu.classList.contains('mobile-open')) {
+        closeMobileMenu();
       } else {
-        openMobileSidebar();
+        openMobileMenu();
       }
     });
   }
 
-  if (sidebarBackdrop) {
-    sidebarBackdrop.addEventListener('click', closeMobileSidebar);
+  if (navBackdrop) {
+    navBackdrop.addEventListener('click', closeMobileMenu);
   }
 
   // Close mobile drawer when clicking navigation links
-  sidebarLinks.forEach((link) => {
+  navLinks.forEach((link) => {
     link.addEventListener('click', () => {
       if (window.innerWidth <= 991) {
-        closeMobileSidebar();
+        closeMobileMenu();
       }
     });
   });
 
-  // ==================== 3. ACTIVE SCROLL SPY ====================
+  // Close mobile menu on window resize > 991px
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 991 && navMenu && navMenu.classList.contains('mobile-open')) {
+      closeMobileMenu();
+    }
+  });
+
+  // ==================== 3. ACTIVE SCROLL SPY & NAVBAR BLUR ====================
   function handleScroll() {
     const scrollPos = window.scrollY;
+
+    // Navbar Scrolled Glass Shadow
+    if (topNavbar) {
+      if (scrollPos > 30) {
+        topNavbar.classList.add('scrolled');
+      } else {
+        topNavbar.classList.remove('scrolled');
+      }
+    }
 
     // Back to top visibility
     if (backToTopBtn) {
@@ -200,14 +208,14 @@ function initPortfolio() {
     // Active Section Spy
     let currentSectionId = '';
     sections.forEach((sec) => {
-      const top = sec.offsetTop - 140;
+      const top = sec.offsetTop - 120;
       const height = sec.offsetHeight;
       if (scrollPos >= top && scrollPos < top + height) {
         currentSectionId = sec.getAttribute('id');
       }
     });
 
-    sidebarLinks.forEach((link) => {
+    navLinks.forEach((link) => {
       link.classList.remove('active');
       if (link.getAttribute('href') === `#${currentSectionId}`) {
         link.classList.add('active');
@@ -223,6 +231,36 @@ function initPortfolio() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
+
+  // ==================== HERO QR CODE GENERATOR ====================
+  function initHeroQrCode() {
+    const qrContainer = document.getElementById('heroQrContainer');
+    if (!qrContainer) return;
+
+    let targetUrl = 'https://jaismuhurt-cloud.github.io/my-portfolio/connect.html';
+
+    // If running on a live domain (e.g. custom domain or GitHub pages / Vercel), use actual canonical target URL
+    if (typeof window !== 'undefined' && window.location && window.location.protocol.startsWith('http')) {
+      const host = window.location.hostname;
+      if (host !== 'localhost' && host !== '127.0.0.1') {
+        try {
+          targetUrl = new URL('connect.html', window.location.href).href;
+        } catch (e) {
+          targetUrl = window.location.origin + '/connect.html';
+        }
+      }
+    }
+
+    if (typeof generateQRCodeSvg === 'function') {
+      try {
+        qrContainer.innerHTML = generateQRCodeSvg(targetUrl, 0);
+      } catch (err) {
+        console.warn('Dynamic QR code generation fallback:', err);
+      }
+    }
+  }
+
+  initHeroQrCode();
 
   // ==================== 4. SKILLS FILTER TABS ====================
   const tabBtns = document.querySelectorAll('[data-skill-tab]');
