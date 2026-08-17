@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181210"/>
+      <stop offset="100%" stop-color="#0b0807"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="spiceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="360" rx="12" fill="url(#bgGrad4)"/>
+  
+  <!-- Subtle Royal Pattern Accent -->
+  <g stroke="#372418" stroke-width="0.8" opacity="0.6">
+    <circle cx="300" cy="180" r="130" fill="none" stroke-dasharray="6,6"/>
+    <circle cx="300" cy="180" r="90" fill="none" stroke-dasharray="2,4"/>
+  </g>
+
+  <!-- Window Frame -->
+  <rect x="25" y="25" width="550" height="310" rx="10" fill="#140f0c" fill-opacity="0.92" stroke="#382519" stroke-width="1.5"/>
+  
+  <!-- Window Header -->
+  <circle cx="45" cy="45" r="4.5" fill="#ef4444" opacity="0.8"/>
+  <circle cx="60" cy="45" r="4.5" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="75" cy="45" r="4.5" fill="#10b981" opacity="0.8"/>
+  <text x="100" y="49" fill="#d97706" font-family="'Space Grotesk', serif" font-size="11" font-weight="700">SAFFRON ROYAL // FINE INDIAN CUISINE</text>
+  <rect x="445" y="37" width="110" height="18" rx="9" fill="#f59e0b" fill-opacity="0.15" stroke="#f59e0b" stroke-width="0.8"/>
+  <text x="500" y="49" fill="#fbbf24" font-family="'Space Grotesk', sans-serif" font-size="9" text-anchor="middle" font-weight="700">ROYAL DINING UI</text>
+
+  <!-- Left: Hero Banner of Restaurant -->
+  <g transform="translate(45, 75)">
+    <rect x="0" y="0" width="280" height="235" rx="8" fill="#1f1612" stroke="#3d2719"/>
+    
+    <rect x="15" y="15" width="250" height="110" rx="6" fill="#100b08" stroke="#3d2719"/>
+    <circle cx="140" cy="65" r="34" fill="#2d1c13" stroke="#f59e0b" stroke-width="1.5"/>
+    <path d="M 140 42 C 146 54 158 58 158 68 C 158 78 149 86 140 86 C 131 86 122 78 122 68 C 122 58 134 54 140 42 Z" fill="url(#spiceGrad)"/>
+    <text x="140" y="112" fill="#fbbf24" font-family="'Space Grotesk', serif" font-size="10" font-weight="600" text-anchor="middle">Saffron &amp; Royal Flavors</text>
+
+    <!-- Heading text -->
+    <text x="15" y="150" fill="#fef3c7" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="700">Authentic Heritage Dining</text>
+    <text x="15" y="168" fill="#a89a8f" font-family="'Inter', sans-serif" font-size="9.5">Crafted with traditional clay ovens &amp; aromatic spices.</text>
+
+    <!-- CTAs -->
+    <rect x="15" y="185" width="115" height="30" rx="6" fill="url(#goldGrad)"/>
+    <text x="72" y="204" fill="#1a0f07" font-family="'Inter', sans-serif" font-size="10" font-weight="700" text-anchor="middle">Reserve Table</text>
+
+    <rect x="140" y="185" width="115" height="30" rx="6" fill="#150f0c" stroke="#f59e0b" stroke-width="0.8"/>
+    <text x="197" y="204" fill="#fbbf24" font-family="'Inter', sans-serif" font-size="10" font-weight="600" text-anchor="middle">Explore Menu</text>
+  </g>
+
+  <!-- Right: Signature Delicacies Grid -->
+  <g transform="translate(340, 75)">
+    <rect x="0" y="0" width="215" height="235" rx="8" fill="#1f1612" stroke="#3d2719"/>
+    <text x="14" y="24" fill="#fbbf24" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="600">Signature Menu Items</text>
+
+    <!-- Item 1 -->
+    <g transform="translate(14, 38)">
+      <rect x="0" y="0" width="187" height="42" rx="6" fill="#140d09" stroke="#3d2719"/>
+      <circle cx="22" cy="21" r="12" fill="#2d1c13"/>
+      <text x="22" y="25" fill="#f97316" font-size="12" text-anchor="middle">🥘</text>
+      <text x="42" y="19" fill="#fef3c7" font-family="'Inter', sans-serif" font-size="10" font-weight="600">Royal Dal Makhani</text>
+      <text x="42" y="32" fill="#a89a8f" font-family="'Inter', sans-serif" font-size="8.5">Slow cooked 24h</text>
+      <text x="175" y="25" fill="#fbbf24" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" text-anchor="end">$18</text>
+    </g>
+
+    <!-- Item 2 -->
+    <g transform="translate(14, 88)">
+      <rect x="0" y="0" width="187" height="42" rx="6" fill="#140d09" stroke="#3d2719"/>
+      <circle cx="22" cy="21" r="12" fill="#2d1c13"/>
+      <text x="22" y="25" fill="#f97316" font-size="12" text-anchor="middle">🍛</text>
+      <text x="42" y="19" fill="#fef3c7" font-family="'Inter', sans-serif" font-size="10" font-weight="600">Dum Pukht Biryani</text>
+      <text x="42" y="32" fill="#a89a8f" font-family="'Inter', sans-serif" font-size="8.5">Aromatic basmati</text>
+      <text x="175" y="25" fill="#fbbf24" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" text-anchor="end">$24</text>
+    </g>
+
+    <!-- Item 3 -->
+    <g transform="translate(14, 138)">
+      <rect x="0" y="0" width="187" height="42" rx="6" fill="#140d09" stroke="#3d2719"/>
+      <circle cx="22" cy="21" r="12" fill="#2d1c13"/>
+      <text x="22" y="25" fill="#f97316" font-size="12" text-anchor="middle">🫓</text>
+      <text x="42" y="19" fill="#fef3c7" font-family="'Inter', sans-serif" font-size="10" font-weight="600">Tandoori Garlic Naan</text>
+      <text x="42" y="32" fill="#a89a8f" font-family="'Inter', sans-serif" font-size="8.5">Clay oven baked</text>
+      <text x="175" y="25" fill="#fbbf24" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" text-anchor="end">$6</text>
+    </g>
+
+    <rect x="14" y="192" width="187" height="28" rx="4" fill="#0d0805" stroke="#3d2719"/>
+    <text x="107" y="210" fill="#a89a8f" font-family="'Space Grotesk', monospace" font-size="9" text-anchor="middle">Responsive Flex &amp; CSS Grid</text>
+  </g>
+</svg>

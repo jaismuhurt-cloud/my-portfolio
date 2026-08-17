@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <!-- Primary Meta Tags -->
+  <title>Muhurt Jaiswal | Aspiring AI/ML Engineer &amp; Developer</title>
+  <meta name="title" content="Muhurt Jaiswal | Aspiring AI/ML Engineer &amp; Developer">
+  <meta name="description" content="Portfolio of Muhurt Jaiswal - B.Tech CSE (AI &amp; ML) student at GLA University (CGPA: 8.12). Building practical applications using Artificial Intelligence, Machine Learning, Data Analytics, and Modern Web Technologies.">
+  <meta name="keywords" content="Muhurt Jaiswal, AI/ML Engineer, Machine Learning, Python, GLA University, CGPA 8.12, Data Science, Portfolio, Developer, B.Tech CSE AI ML">
+  <meta name="author" content="Muhurt Jaiswal">
+  <meta name="theme-color" content="#06080d">
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://muhurtjaiswal.dev/">
+  <meta property="og:title" content="Muhurt Jaiswal | Aspiring AI/ML Engineer &amp; Developer">
+  <meta property="og:description" content="B.Tech CSE (AI &amp; ML) at GLA University (CGPA: 8.12). Turning ideas into practical applications through code, data, and intelligent systems.">
+  <meta property="og:image" content="assets/images/project-spam.svg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Muhurt Jaiswal | Aspiring AI/ML Engineer &amp; Developer">
+  <meta property="twitter:description" content="B.Tech CSE (AI &amp; ML) at GLA University (CGPA: 8.12). Turning ideas into practical applications through code, data, and intelligent systems.">
+  <meta property="twitter:image" content="assets/images/project-spam.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- DevIcon for Tech Stack Logos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="has-sidebar">
+
+  <!-- Subtle Interactive Neural Network Background Canvas -->
+  <canvas id="neuralCanvas" class="neural-canvas"></canvas>
+
+  <!-- Ambient Glow Elements -->
+  <div class="ambient-glow glow-top" aria-hidden="true"></div>
+  <div class="ambient-glow glow-bottom" aria-hidden="true"></div>
+
+  <!-- Mobile Top Header Bar (Visible on <= 991px) -->
+  <header class="mobile-header">
+    <div class="mobile-header-inner">
+      <button id="mobileSidebarToggle" class="mobile-toggle-btn" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <a href="#home" class="mobile-brand">
+        <span class="brand-monogram">MJ</span>
+        <span class="brand-name">Muhurt Jaiswal<span class="brand-dot">.</span></span>
+      </a>
+      <a href="#contact" class="btn btn-sm btn-nav-cta btn-glow" aria-label="Contact Muhurt">
+        <i class="fa-solid fa-paper-plane"></i>
+      </a>
+    </div>
+  </header>
+
+  <!-- Mobile Backdrop Overlay -->
+  <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+  <!-- ==================== FIXED / COLLAPSIBLE LEFT SIDEBAR ==================== -->
+  <aside id="sidebar" class="sidebar" aria-label="Main Navigation">
+    <div class="sidebar-header">
+      <a href="#home" class="sidebar-brand" aria-label="Muhurt Jaiswal Home">
+        <span class="brand-monogram">MJ</span>
+        <span class="brand-name">Muhurt Jaiswal<span class="brand-dot">.</span></span>
+      </a>
+      <button id="sidebarCollapseBtn" class="sidebar-collapse-btn" aria-label="Toggle Sidebar" title="Collapse / Expand Sidebar">
+        <i class="fa-solid fa-chevron-left collapse-icon"></i>
+      </button>
+    </div>
+
+    <!-- Sidebar Navigation Links -->
+    <nav class="sidebar-nav">
+      <ul class="sidebar-list">
+        <li class="sidebar-item">
+          <a href="#home" class="sidebar-link active" title="Home">
+            <i class="fa-solid fa-house"></i>
+            <span class="nav-text">Home</span>
+          </a>
+        </li>
+        <li class="sidebar-item">
+          <a href="#about" class="sidebar-link" title="About">
+            <i class="fa-solid fa-user-astronaut"></i>
+            <span class="nav-text">About</span>
+          </a>
+        </li>
+        <li class="sidebar-item">
+          <a href="#skills" class="sidebar-link" title="Skills">
+            <i class="fa-solid fa-microchip"></i>
+            <span class="nav-text">Skills</span>
+          </a>
+        </li>
+        <li class="sidebar-item">
+          <a href="#projects" class="sidebar-link" title="Projects">
+            <i class="fa-solid fa-folder-open"></i>
+            <span class="nav-text">Projects</span>
+          </a>
+        </li>
+        <li class="sidebar-item">
+          <a href="#certifications" class="sidebar-link" title="Certifications">
+            <i class="fa-solid fa-award"></i>
+            <span class="nav-text">Certifications</span>
+          </a>
+        </li>
+        <li class="sidebar-item">
+          <a href="#upcoming-projects" class="sidebar-link" title="Upcoming Projects">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            <span class="nav-text">Upcoming Projects</span>
+          </a>
+        </li>
+        <li class="sidebar-item">
+          <a href="#education" class="sidebar-link" title="Education">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span class="nav-text">Education</span>
+          </a>
+        </li>
+        <li class="sidebar-item">
+          <a href="#contact" class="sidebar-link" title="Contact">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span class="nav-text">Contact</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Sidebar Footer Actions & Socials -->
+    <div class="sidebar-footer">
+      <div class="sidebar-status-pill">
+        <span class="status-dot"></span>
+        <span class="status-text">Available for Internships</span>
+      </div>
+
+      <a href="#contact" class="btn btn-sidebar-cta btn-glow" title="Let's Connect">
+        <span class="cta-text">Let's Connect</span>
+        <i class="fa-solid fa-arrow-right-long"></i>
+      </a>
+
+      <div class="sidebar-socials">
+        <a href="https://github.com/jaismuhurt-cloud" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile" title="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/muhurt-jaiswal-a20527388/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile" title="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:jaismuhurt@gmail.com" class="social-icon" aria-label="Send Email" title="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== MAIN CONTENT WRAPPER ==================== -->
+  <div id="contentWrapper" class="content-wrapper">
+    <main id="mainContent">
+
+      <!-- ==================== 1. HERO SECTION ==================== -->
+      <section id="home" class="hero-section">
+        <div class="container hero-container">
+          
+          <!-- LEFT COLUMN: Hero Content & Mini Stack -->
+          <div class="hero-content" data-reveal="left">
+            
+            <div class="hero-text-wrap">
+              <h1 class="hero-title">
+                Hi, I'm <span class="name-highlight">Muhurt Jaiswal</span>.
+              </h1>
+
+              <h2 class="hero-subtitle">
+                <span class="hero-tagline text-gradient" id="heroTagline">Build with AI and Code</span><span class="typewriter-cursor" id="taglineCursor" aria-hidden="true">|</span>
+              </h2>
+
+              <p class="hero-description">
+                Computer Science undergraduate specializing in Artificial Intelligence &amp; Machine Learning at GLA University. Passionate about turning ideas into practical, intelligent systems through machine learning models, clean code, and modern web architectures.
+              </p>
+
+              <!-- Call to Actions -->
+              <div class="hero-cta-group">
+                <a href="#projects" class="btn btn-primary btn-glow">
+                  <span>View Projects</span>
+                  <i class="fa-solid fa-arrow-down"></i>
+                </a>
+                <a href="assets/resume/Muhurt_Jaiswal_Resume.pdf" download="Muhurt_Jaiswal_Resume.pdf" class="btn btn-secondary">
+                  <i class="fa-solid fa-file-arrow-down"></i>
+                  <span>Download Resume</span>
+                </a>
+              </div>
+
+              <!-- Social Links Bar -->
+              <div class="hero-socials">
+                <span class="social-label">Connect:</span>
+                <a href="https://github.com/jaismuhurt-cloud" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile" title="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/muhurt-jaiswal-a20527388/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile" title="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:jaismuhurt@gmail.com" class="social-icon" aria-label="Send Email" title="Email">
+                  <i class="fa-solid fa-envelope"></i>
+                </a>
+                <div class="social-status-pill">
+                  <span class="status-dot"></span>
+                  <span>Available for Internships</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- What I Work With Mini Section -->
+            <div class="hero-tech-block glass-panel" data-reveal="bottom">
+              <div class="hero-tech-header">
+                <span class="hero-tech-label"><i class="fa-solid fa-layer-group"></i> What I Work With</span>
+              </div>
+              <div class="hero-tech-grid">
+                <!-- Column 1: AI / ML -->
+                <div class="hero-tech-col">
+                  <h3 class="tech-col-title">AI / ML</h3>
+                  <div class="tech-pill-list">
+                    <span class="tech-pill">Python</span>
+                    <span class="tech-pill">Scikit-learn</span>
+                    <span class="tech-pill">Machine Learning</span>
+                    <span class="tech-pill">NLP</span>
+                  </div>
+                </div>
+
+                <!-- Column 2: Data & Visualization -->
+                <div class="hero-tech-col">
+                  <h3 class="tech-col-title">Data &amp; Visualization</h3>
+                  <div class="tech-pill-list">
+                    <span class="tech-pill">Pandas</span>
+                    <span class="tech-pill">SQL</span>
+                    <span class="tech-pill">Matplotlib</span>
+                    <span class="tech-pill">Data Analytics</span>
+                  </div>
+                </div>
+
+                <!-- Column 3: Web & Backend -->
+                <div class="hero-tech-col">
+                  <h3 class="tech-col-title">Web &amp; Backend</h3>
+                  <div class="tech-pill-list">
+                    <span class="tech-pill">HTML/CSS</span>
+                    <span class="tech-pill">JavaScript</span>
+                    <span class="tech-pill">Supabase</span>
+                    <span class="tech-pill">Postman</span>
+                    <span class="tech-pill">APIs</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- RIGHT COLUMN: Tech Stack Constellation Diagram -->
+          <div class="hero-visual" data-reveal="right" aria-label="Tech Stack Constellation">
+            <div class="constellation-wrapper">
+              
+              <!-- Subtle Background Ambient Glow -->
+              <div class="constellation-ambient-glow" aria-hidden="true"></div>
+
+              <!-- SVG Connected Rays & Orbit Lines -->
+              <svg class="constellation-svg" viewBox="0 0 520 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Orbit Rings (Center: 260, 260) -->
+                <circle cx="260" cy="260" r="120" class="constellation-orbit orbit-inner" />
+                <circle cx="260" cy="260" r="195" class="constellation-orbit orbit-outer" />
+
+                <!-- Connecting Rays to 8 Satellite Nodes -->
+                <!-- 1. Python (105, 90) -->
+                <line x1="260" y1="260" x2="105" y2="90" class="constellation-ray" />
+                <!-- 2. NLP (260, 58) -->
+                <line x1="260" y1="260" x2="260" y2="58" class="constellation-ray" />
+                <!-- 3. SQL (415, 90) -->
+                <line x1="260" y1="260" x2="415" y2="90" class="constellation-ray" />
+                <!-- 4. JavaScript (450, 260) -->
+                <line x1="260" y1="260" x2="450" y2="260" class="constellation-ray" />
+                <!-- 5. Matplotlib (415, 430) -->
+                <line x1="260" y1="260" x2="415" y2="430" class="constellation-ray" />
+                <!-- 6. Supabase (260, 462) -->
+                <line x1="260" y1="260" x2="260" y2="462" class="constellation-ray" />
+                <!-- 7. Pandas (105, 430) -->
+                <line x1="260" y1="260" x2="105" y2="430" class="constellation-ray" />
+                <!-- 8. ML (70, 260) -->
+                <line x1="260" y1="260" x2="70" y2="260" class="constellation-ray" />
+
+                <!-- Subtle Inter-Node Constellation Web Lines -->
+                <line x1="105" y1="90" x2="260" y2="58" class="constellation-chord" />
+                <line x1="260" y1="58" x2="415" y2="90" class="constellation-chord" />
+                <line x1="415" y1="90" x2="450" y2="260" class="constellation-chord" />
+                <line x1="450" y1="260" x2="415" y2="430" class="constellation-chord" />
+                <line x1="415" y1="430" x2="260" y2="462" class="constellation-chord" />
+                <line x1="260" y1="462" x2="105" y2="430" class="constellation-chord" />
+                <line x1="105" y1="430" x2="70" y2="260" class="constellation-chord" />
+                <line x1="70" y1="260" x2="105" y2="90" class="constellation-chord" />
+
+                <!-- Small Animated Glowing Connection Pulse Dots -->
+                <circle cx="175" cy="166" r="3" class="ray-dot" />
+                <circle cx="260" cy="149" r="3" class="ray-dot" />
+                <circle cx="345" cy="166" r="3" class="ray-dot" />
+                <circle cx="365" cy="260" r="3" class="ray-dot" />
+                <circle cx="345" cy="354" r="3" class="ray-dot" />
+                <circle cx="260" cy="371" r="3" class="ray-dot" />
+                <circle cx="175" cy="354" r="3" class="ray-dot" />
+                <circle cx="155" cy="260" r="3" class="ray-dot" />
+              </svg>
+
+              <!-- Center Hub Node: BUILDING WITH -->
+              <div class="constellation-center">
+                <div class="center-glow-core"></div>
+                <div class="center-node-card">
+                  <span class="center-title-top">BUILDING</span>
+                  <span class="center-title-bottom text-gradient">WITH</span>
+                </div>
+              </div>
+
+              <!-- 8 Connected Satellite Technology Nodes -->
+              <!-- 1. Python -->
+              <div class="c-node node-python" style="top: 17.3%; left: 20.2%;">
+                <div class="node-icon"><i class="devicon-python-plain colored"></i></div>
+                <span class="node-label">Python</span>
+              </div>
+
+              <!-- 2. NLP -->
+              <div class="c-node node-nlp" style="top: 11.2%; left: 50%;">
+                <div class="node-icon"><i class="fa-solid fa-comments text-cyan"></i></div>
+                <span class="node-label">NLP</span>
+              </div>
+
+              <!-- 3. SQL -->
+              <div class="c-node node-sql" style="top: 17.3%; left: 79.8%;">
+                <div class="node-icon"><i class="fa-solid fa-database text-purple"></i></div>
+                <span class="node-label">SQL</span>
+              </div>
+
+              <!-- 4. JavaScript -->
+              <div class="c-node node-js" style="top: 50%; left: 86.5%;">
+                <div class="node-icon"><i class="devicon-javascript-plain colored"></i></div>
+                <span class="node-label">JavaScript</span>
+              </div>
+
+              <!-- 5. Matplotlib -->
+              <div class="c-node node-matplotlib" style="top: 82.7%; left: 79.8%;">
+                <div class="node-icon"><i class="fa-solid fa-chart-line text-blue"></i></div>
+                <span class="node-label">Matplotlib</span>
+              </div>
+
+              <!-- 6. Supabase -->
+              <div class="c-node node-supabase" style="top: 88.8%; left: 50%;">
+                <div class="node-icon"><i class="devicon-supabase-plain colored"></i></div>
+                <span class="node-label">Supabase</span>
+              </div>
+
+              <!-- 7. Pandas -->
+              <div class="c-node node-pandas" style="top: 82.7%; left: 20.2%;">
+                <div class="node-icon"><i class="devicon-pandas-plain colored"></i></div>
+                <span class="node-label">Pandas</span>
+              </div>
+
+              <!-- 8. ML -->
+              <div class="c-node node-ml" style="top: 50%; left: 13.5%;">
+                <div class="node-icon"><i class="fa-solid fa-brain text-emerald"></i></div>
+                <span class="node-label">ML</span>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== 2. ABOUT SECTION ==================== -->
+      <section id="about" class="section about-section">
+        <div class="container">
+          
+          <div class="section-header" data-reveal="top">
+            <span class="section-tag"><i class="fa-solid fa-user-astronaut"></i> Background</span>
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">AI/ML Student • Developer • Problem Solver</p>
+          </div>
+
+          <div class="about-grid">
+            
+            <!-- About Narrative -->
+            <div class="about-narrative glass-panel" data-reveal="left">
+              <div class="narrative-badge">
+                <i class="fa-solid fa-code"></i>
+                <span>Engineering &amp; Intelligence</span>
+              </div>
+              
+              <h3 class="narrative-heading">
+                Passionate about building practical applications using AI, data, and modern web technologies.
+              </h3>
+              
+              <p class="narrative-text">
+                I am currently pursuing my <strong>B.Tech in Computer Science &amp; Engineering with a specialization in Artificial Intelligence &amp; Machine Learning</strong> at <strong>GLA University (CGPA: 8.12)</strong>.
+              </p>
+              
+              <p class="narrative-text">
+                My technical journey is driven by a deep interest in bridging algorithmic models with real-world products. I actively work across <strong>AI/ML Pipelines (Python, Scikit-learn, Pandas, TF-IDF), Modern Web Engineering (JavaScript, HTML5, CSS3, Streamlit), Relational Databases (SQL, PostgreSQL, MySQL), and Cloud Platforms (Microsoft Azure AZ-900)</strong>.
+              </p>
+
+              <p class="narrative-text">
+                Whether architecting an end-to-end spam email classification pipeline with Scikit-learn and Streamlit or developing dynamic API-driven dashboards and responsive web experiences, I prioritize clean logic, performance, and intuitive user design.
+              </p>
+
+              <!-- Quick Key Metrics -->
+              <div class="about-facts-grid">
+                <div class="fact-card">
+                  <span class="fact-icon"><i class="fa-solid fa-building-columns"></i></span>
+                  <div>
+                    <span class="fact-title">GLA University</span>
+                    <span class="fact-subtitle">B.Tech CSE (AI &amp; ML)</span>
+                  </div>
+                </div>
+                <div class="fact-card">
+                  <span class="fact-icon"><i class="fa-solid fa-award text-emerald"></i></span>
+                  <div>
+                    <span class="fact-title">Academic Score</span>
+                    <span class="fact-subtitle">CGPA: 8.12 / 10.0</span>
+                  </div>
+                </div>
+                <div class="fact-card">
+                  <span class="fact-icon"><i class="fa-solid fa-compass"></i></span>
+                  <div>
+                    <span class="fact-title">Career Goal</span>
+                    <span class="fact-subtitle">Aspiring AI/ML Engineer</span>
+                  </div>
+                </div>
+                <div class="fact-card">
+                  <span class="fact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                  <div>
+                    <span class="fact-title">Location</span>
+                    <span class="fact-subtitle">Mathura, Uttar Pradesh, IN</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4 Core Highlight Cards -->
+            <div class="about-highlights" data-reveal="right">
+              
+              <div class="highlight-card glass-panel glow-hover">
+                <div class="card-glow-layer"></div>
+                <div class="highlight-icon icon-ai">
+                  <i class="fa-solid fa-brain"></i>
+                </div>
+                <h4 class="highlight-title">AI / ML</h4>
+                <p class="highlight-desc">
+                  Machine learning workflows, NLP vectorization (TF-IDF), model evaluation, predictive classification, and data pipelines using Scikit-learn, Pandas, and NumPy.
+                </p>
+                <div class="highlight-tags">
+                  <span>Python</span>
+                  <span>Scikit-learn</span>
+                  <span>Pandas</span>
+                  <span>TF-IDF</span>
+                </div>
+              </div>
+
+              <div class="highlight-card glass-panel glow-hover">
+                <div class="card-glow-layer"></div>
+                <div class="highlight-icon icon-web">
+                  <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h4 class="highlight-title">Web Development</h4>
+                <p class="highlight-desc">
+                  Modern responsive interfaces, interactive dashboards, REST API integration, and clean modular JavaScript with a strong eye for UI/UX aesthetics.
+                </p>
+                <div class="highlight-tags">
+                  <span>HTML5 / CSS3</span>
+                  <span>JavaScript</span>
+                  <span>Streamlit</span>
+                  <span>REST APIs</span>
+                </div>
+              </div>
+
+              <div class="highlight-card glass-panel glow-hover">
+                <div class="card-glow-layer"></div>
+                <div class="highlight-icon icon-data">
+                  <i class="fa-solid fa-database"></i>
+                </div>
+                <h4 class="highlight-title">Databases &amp; SQL</h4>
+                <p class="highlight-desc">
+                  Relational data modeling, SQL querying, PostgreSQL and MySQL administration, schema design, and cloud-native backend integration with Supabase.
+                </p>
+                <div class="highlight-tags">
+                  <span>SQL</span>
+                  <span>PostgreSQL</span>
+                  <span>MySQL</span>
+                  <span>Supabase</span>
+                </div>
+              </div>
+
+              <div class="highlight-card glass-panel glow-hover">
+                <div class="card-glow-layer"></div>
+                <div class="highlight-icon icon-solve">
+                  <i class="fa-solid fa-cubes-stacked"></i>
+                </div>
+                <h4 class="highlight-title">Tools &amp; Cloud</h4>
+                <p class="highlight-desc">
+                  Version control with Git/GitHub, Microsoft Azure AZ-900 cloud foundations, data structures &amp; algorithms practice, VS Code, and Google Colab.
+                </p>
+                <div class="highlight-tags">
+                  <span>Azure (AZ-900)</span>
+                  <span>Git / GitHub</span>
+                  <span>VS Code</span>
+                  <span>Colab</span>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 3. SKILLS SECTION ==================== -->
+      <section id="skills" class="section skills-section">
+        <div class="container">
+          
+          <div class="section-header" data-reveal="top">
+            <span class="section-tag"><i class="fa-solid fa-microchip"></i> Tech Stack</span>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">Core proficiencies categorized across AI/ML, Web, Databases, and Developer Tools</p>
+          </div>
+
+          <!-- Skills Filter Tabs -->
+          <div class="skills-tabs" data-reveal="top">
+            <button class="tab-btn active" data-skill-tab="all">All Skills</button>
+            <button class="tab-btn" data-skill-tab="aiml">AI / ML</button>
+            <button class="tab-btn" data-skill-tab="web">Web</button>
+            <button class="tab-btn" data-skill-tab="databases">Databases</button>
+            <button class="tab-btn" data-skill-tab="tools">Tools</button>
+          </div>
+
+          <!-- Skills Grid Layout: 4 Main Categories -->
+          <div class="skills-grid" id="skillsGrid" data-reveal="bottom">
+            
+            <!-- Category 1: AI / ML -->
+            <div class="skill-category-card glass-panel" data-category="aiml">
+              <div class="category-header">
+                <div class="cat-icon text-emerald"><i class="fa-solid fa-brain"></i></div>
+                <h3 class="cat-title">AI / ML</h3>
+              </div>
+              <div class="skill-items-list">
+                <div class="skill-chip"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+                <div class="skill-chip"><i class="fa-solid fa-robot text-emerald"></i><span>Machine Learning</span></div>
+                <div class="skill-chip"><i class="devicon-scikitlearn-plain colored"></i><span>Scikit-learn</span></div>
+                <div class="skill-chip"><i class="devicon-pandas-plain colored"></i><span>Pandas</span></div>
+                <div class="skill-chip"><i class="devicon-numpy-plain colored"></i><span>NumPy</span></div>
+                <div class="skill-chip"><i class="fa-solid fa-file-lines text-cyan"></i><span>TF-IDF Vectorization</span></div>
+                <div class="skill-chip"><i class="fa-solid fa-broom text-emerald"></i><span>Data Preprocessing</span></div>
+                <div class="skill-chip"><i class="fa-solid fa-chart-line text-cyan"></i><span>Model Evaluation</span></div>
+              </div>
+            </div>
+
+            <!-- Category 2: Web -->
+            <div class="skill-category-card glass-panel" data-category="web">
+              <div class="category-header">
+                <div class="cat-icon text-cyan"><i class="fa-solid fa-globe"></i></div>
+                <h3 class="cat-title">Web</h3>
+              </div>
+              <div class="skill-items-list">
+                <div class="skill-chip"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
+                <div class="skill-chip"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
+                <div class="skill-chip"><i class="devicon-javascript-plain colored"></i><span>JavaScript (ES6+)</span></div>
+                <div class="skill-chip"><i class="devicon-streamlit-plain colored"></i><span>Streamlit</span></div>
+                <div class="skill-chip"><i class="fa-solid fa-network-wired text-cyan"></i><span>REST APIs</span></div>
+                <div class="skill-chip"><i class="fa-solid fa-mobile-screen-button text-purple"></i><span>Responsive Design</span></div>
+              </div>
+            </div>
+
+            <!-- Category 3: Databases -->
+            <div class="skill-category-card glass-panel" data-category="databases">
+              <div class="category-header">
+                <div class="cat-icon text-purple"><i class="fa-solid fa-database"></i></div>
+                <h3 class="cat-title">Databases</h3>
+              </div>
+              <div class="skill-items-list">
+                <div class="skill-chip"><i class="fa-solid fa-table text-purple"></i><span>SQL</span></div>
+                <div class="skill-chip"><i class="devicon-postgresql-plain colored"></i><span>PostgreSQL</span></div>
+                <div class="skill-chip"><i class="devicon-mysql-original colored"></i><span>MySQL</span></div>
+                <div class="skill-chip"><i class="devicon-supabase-plain colored"></i><span>Supabase</span></div>
+                <div class="skill-chip"><i class="fa-solid fa-database text-cyan"></i><span>DBMS</span></div>
+              </div>
+            </div>
+
+            <!-- Category 4: Tools -->
+            <div class="skill-category-card glass-panel" data-category="tools">
+              <div class="category-header">
+                <div class="cat-icon text-orange"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <h3 class="cat-title">Tools</h3>
+              </div>
+              <div class="skill-items-list">
+                <div class="skill-chip"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+                <div class="skill-chip"><i class="devicon-github-original"></i><span>GitHub</span></div>
+                <div class="skill-chip"><i class="devicon-vscode-plain colored"></i><span>VS Code</span></div>
+                <div class="skill-chip"><i class="fa-solid fa-code-merge text-orange"></i><span>Google Colab</span></div>
+                <div class="skill-chip"><i class="devicon-kaggle-original colored"></i><span>Kaggle</span></div>
+                <div class="skill-chip"><i class="devicon-postman-plain colored"></i><span>Postman</span></div>
+                <div class="skill-chip"><i class="devicon-vercel-original"></i><span>Vercel</span></div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== 4. PROJECTS SECTION ==================== -->
+      <section id="projects" class="section projects-section">
+        <div class="container">
+          
+          <div class="section-header" data-reveal="top">
+            <span class="section-tag"><i class="fa-solid fa-folder-open"></i> Portfolio</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Practical implementations spanning AI/Machine Learning, Dynamic APIs, and Modern Web Applications</p>
+          </div>
+
+          <!-- Project Filter Buttons -->
+          <div class="projects-filter-bar" data-reveal="top">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="aiml">AI / ML</button>
+            <button class="filter-btn" data-filter="web">Web &amp; UI</button>
+          </div>
+
+          <!-- Projects Grid: 4 Featured Projects (Clean text/card layout without image thumbnails) -->
+          <div class="projects-grid" id="projectsGrid">
+            
+            <!-- PROJECT 1: AI Email Spam Detector -->
+            <div class="project-card glass-panel glow-hover" data-category="aiml" data-reveal="bottom" data-project-id="ai-spam-detector" data-project-url="https://ml-ai-email-spam-detector.streamlit.app/" title="Click to view live Streamlit app">
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-badge aiml-badge">AI / Machine Learning</span>
+                  <span class="project-status">Featured</span>
+                </div>
+
+                <h3 class="project-title">AI Email Spam Detector</h3>
+
+                <p class="project-description">
+                  A high-accuracy machine learning application that detects and classifies incoming emails as spam or legitimate using NLP preprocessing, TF-IDF feature extraction, and trained classification models.
+                </p>
+
+                <div class="project-highlights-list">
+                  <span><i class="fa-solid fa-check text-emerald"></i> Text preprocessing &amp; TF-IDF vectorization</span>
+                  <span><i class="fa-solid fa-check text-emerald"></i> Scikit-learn classification pipeline (98%+ precision)</span>
+                  <span><i class="fa-solid fa-check text-emerald"></i> Interactive Streamlit interface &amp; Joblib serialization</span>
+                </div>
+
+                <div class="project-tech-tags">
+                  <span>Python</span>
+                  <span>Scikit-learn</span>
+                  <span>TF-IDF</span>
+                  <span>Pandas</span>
+                  <span>NumPy</span>
+                  <span>Streamlit</span>
+                  <span>Joblib</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/jaismuhurt-cloud/AI-Email-Spam-Detector" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                  <button type="button" class="btn btn-primary btn-sm view-details-btn" data-modal="ai-spam-detector">
+                    <i class="fa-solid fa-circle-info"></i> Project Details
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- PROJECT 2: Weather Dashboard -->
+            <div class="project-card glass-panel glow-hover" data-category="web" data-reveal="bottom" data-project-id="weather-dashboard" data-project-url="https://weather-dashboard-teal-nu.vercel.app/" title="Click to view live application">
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-badge web-badge">Web Application</span>
+                  <span class="project-status">Featured</span>
+                </div>
+
+                <h3 class="project-title">Weather Dashboard</h3>
+
+                <p class="project-description">
+                  A dynamic and responsive weather dashboard that retrieves real-time meteorological information via REST API integration, delivering live forecasts with an atmospheric UI.
+                </p>
+
+                <div class="project-highlights-list">
+                  <span><i class="fa-solid fa-check text-emerald"></i> REST API dynamic weather data integration</span>
+                  <span><i class="fa-solid fa-check text-emerald"></i> Location-based search &amp; multi-day forecast stream</span>
+                  <span><i class="fa-solid fa-check text-emerald"></i> Clean responsive atmospheric UI with real-time metrics</span>
+                </div>
+
+                <div class="project-tech-tags">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>JavaScript</span>
+                  <span>REST API</span>
+                  <span>JSON</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/jaismuhurt-cloud/Weather-Dashboard" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                  <button type="button" class="btn btn-primary btn-sm view-details-btn" data-modal="weather-dashboard">
+                    <i class="fa-solid fa-circle-info"></i> Project Details
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- PROJECT 3: Saffron Royal Indian Cuisine -->
+            <div class="project-card glass-panel glow-hover" data-category="web" data-reveal="bottom" data-project-id="saffron-restaurant" data-project-url="https://saffron-royal-indian-cuisine.vercel.app/" title="Click to view live application">
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-badge web-badge">Frontend / UI</span>
+                  <span class="project-status">Featured</span>
+                </div>
+
+                <h3 class="project-title">Saffron Royal Indian Cuisine</h3>
+
+                <p class="project-description">
+                  A luxury dining restaurant web application featuring royal heritage gastronomy branding, categorized culinary menus, table reservation workflows, and cross-device responsiveness.
+                </p>
+
+                <div class="project-highlights-list">
+                  <span><i class="fa-solid fa-check text-emerald"></i> Royal heritage gastronomy branding &amp; luxury UI</span>
+                  <span><i class="fa-solid fa-check text-emerald"></i> Interactive culinary menu &amp; table reservation system</span>
+                  <span><i class="fa-solid fa-check text-emerald"></i> Cross-device fluid responsiveness &amp; zero-dependency JS</span>
+                </div>
+
+                <div class="project-tech-tags">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>JavaScript</span>
+                  <span>Responsive Design</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/jaismuhurt-cloud/Saffron-Royal-Indian-Cuisine" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                  <button type="button" class="btn btn-primary btn-sm view-details-btn" data-modal="saffron-restaurant">
+                    <i class="fa-solid fa-circle-info"></i> Project Details
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- PROJECT 4: DevLens -->
+            <div class="project-card glass-panel glow-hover" data-category="web" data-reveal="bottom" data-project-id="devlens-portfolio" data-project-url="https://github.com/jaismuhurt-cloud/DevLens" title="Click to view GitHub repository">
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-badge web-badge">Frontend / Developer Tool</span>
+                  <span class="project-status">Featured</span>
+                </div>
+
+                <h3 class="project-title">DevLens</h3>
+
+                <p class="project-description">
+                  A modern, futuristic developer portfolio platform engineered to showcase technical projects, skills matrix, interactive terminal simulation, and developer credentials with sleek aesthetics.
+                </p>
+
+                <div class="project-highlights-list">
+                  <span><i class="fa-solid fa-check text-emerald"></i> Modern futuristic UI design system &amp; glassmorphism</span>
+                  <span><i class="fa-solid fa-check text-emerald"></i> Interactive terminal simulation &amp; dynamic modals</span>
+                  <span><i class="fa-solid fa-check text-emerald"></i> High-performance, zero-dependency vanilla architecture</span>
+                </div>
+
+                <div class="project-tech-tags">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>JavaScript</span>
+                  <span>Glassmorphism</span>
+                  <span>UI/UX</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/jaismuhurt-cloud/DevLens" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                  <button type="button" class="btn btn-primary btn-sm view-details-btn" data-modal="devlens-portfolio">
+                    <i class="fa-solid fa-circle-info"></i> Project Details
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== 5. CERTIFICATIONS SECTION ==================== -->
+      <section id="certifications" class="section certs-section">
+        <div class="container">
+          
+          <div class="section-header" data-reveal="top">
+            <span class="section-tag"><i class="fa-solid fa-award"></i> Continuous Learning</span>
+            <h2 class="section-title">Certifications</h2>
+            <p class="section-subtitle">Credentials and structured learning pathways across AI, Cloud Architecture, Python, and Machine Learning</p>
+          </div>
+
+          <div class="certs-grid">
+            
+            <!-- Cert 1: Microsoft Certified: Azure Fundamentals -->
+            <a href="assets/certificates/azure-fundamentals.png" class="cert-card glass-panel glow-hover cert-image-link" data-cert-type="image" data-cert-title="Microsoft Certified: Azure Fundamentals" data-reveal="bottom" aria-label="Microsoft Certified: Azure Fundamentals">
+              <div class="cert-icon-wrapper text-blue">
+                <i class="devicon-azure-plain colored"></i>
+              </div>
+              <div class="cert-body">
+                <span class="cert-issuer">Microsoft</span>
+                <h3 class="cert-name">Microsoft Certified: Azure Fundamentals</h3>
+                <p class="cert-date"><i class="fa-regular fa-calendar"></i> Date Issued: May 18, 2026</p>
+                <div class="cert-footer-row">
+                  <div class="cert-status-tag verified">
+                    <i class="fa-solid fa-circle-check"></i> Azure Certified / Verified
+                  </div>
+                  <span class="cert-view-action"><i class="fa-solid fa-eye"></i> View Certificate</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Cert 2: Introduction to Artificial Intelligence -->
+            <a href="assets/certificates/introduction-to-artificial-intelligence.png" class="cert-card glass-panel glow-hover cert-image-link" data-cert-type="image" data-cert-title="Introduction to Artificial Intelligence" data-reveal="bottom" aria-label="Introduction to Artificial Intelligence Certificate">
+              <div class="cert-icon-wrapper text-emerald">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <div class="cert-body">
+                <span class="cert-issuer">Simplilearn</span>
+                <h3 class="cert-name">Introduction to Artificial Intelligence</h3>
+                <p class="cert-date"><i class="fa-regular fa-calendar"></i> Date: May 30, 2026 &bull; Code: 10288844</p>
+                <div class="cert-footer-row">
+                  <div class="cert-status-tag completed">
+                    <i class="fa-solid fa-circle-check"></i> Completed Certificate
+                  </div>
+                  <span class="cert-view-action"><i class="fa-solid fa-eye"></i> View Certificate</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Cert 3: Introduction to OpenAI GPT Models -->
+            <a href="assets/certificates/introduction-to-openai-gpt-models.png" class="cert-card glass-panel glow-hover cert-image-link" data-cert-type="image" data-cert-title="Introduction to OpenAI GPT Models" data-reveal="bottom" aria-label="Introduction to OpenAI GPT Models Certificate">
+              <div class="cert-icon-wrapper text-purple">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+              <div class="cert-body">
+                <span class="cert-issuer">Infosys Springboard</span>
+                <h3 class="cert-name">Introduction to OpenAI GPT Models</h3>
+                <p class="cert-date"><i class="fa-regular fa-calendar"></i> Date: June 1, 2026</p>
+                <div class="cert-footer-row">
+                  <div class="cert-status-tag completed">
+                    <i class="fa-solid fa-circle-check"></i> Coursework Completed
+                  </div>
+                  <span class="cert-view-action"><i class="fa-solid fa-eye"></i> View Certificate</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Cert 4: Machine Learning Using Python -->
+            <a href="assets/certificates/machine-learning-using-python.png" class="cert-card glass-panel glow-hover cert-image-link" data-cert-type="image" data-cert-title="Machine Learning Using Python" data-reveal="bottom" aria-label="Machine Learning Using Python Certificate">
+              <div class="cert-icon-wrapper text-emerald">
+                <i class="devicon-python-plain colored"></i>
+              </div>
+              <div class="cert-body">
+                <span class="cert-issuer">Infosys Springboard</span>
+                <h3 class="cert-name">Machine Learning Using Python</h3>
+                <p class="cert-date"><i class="fa-regular fa-calendar"></i> Date: May 31, 2026 &bull; Code: 10290412</p>
+                <div class="cert-footer-row">
+                  <div class="cert-status-tag completed">
+                    <i class="fa-solid fa-circle-check"></i> Coursework Completed
+                  </div>
+                  <span class="cert-view-action"><i class="fa-solid fa-eye"></i> View Certificate</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Cert 5: Python (Kaggle) -->
+            <a href="assets/certificates/python-kaggle.png" class="cert-card glass-panel glow-hover cert-image-link" data-cert-type="image" data-cert-title="Python — Kaggle" data-reveal="bottom" aria-label="Python Certificate Kaggle">
+              <div class="cert-icon-wrapper text-cyan">
+                <i class="devicon-kaggle-original colored"></i>
+              </div>
+              <div class="cert-body">
+                <span class="cert-issuer">Kaggle</span>
+                <h3 class="cert-name">Python</h3>
+                <p class="cert-date"><i class="fa-regular fa-calendar"></i> Date: July 26, 2026</p>
+                <div class="cert-footer-row">
+                  <div class="cert-status-tag completed">
+                    <i class="fa-solid fa-circle-check"></i> Completed Course / Certificate
+                  </div>
+                  <span class="cert-view-action"><i class="fa-solid fa-eye"></i> View Certificate</span>
+                </div>
+              </div>
+            </a>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== 6. UPCOMING & IN-PROGRESS PROJECTS SECTION ==================== -->
+      <section id="upcoming-projects" class="section upcoming-section">
+        <div class="container">
+          
+          <div class="section-header" data-reveal="top">
+            <span class="section-tag"><i class="fa-solid fa-clock-rotate-left"></i> In Pipeline</span>
+            <h2 class="section-title">Upcoming &amp; In-Progress Projects</h2>
+            <p class="section-subtitle">Real-world problem statements and intelligent systems currently under development and planned exploration</p>
+          </div>
+
+          <div class="upcoming-grid">
+            
+            <!-- PROJECT 1: AI-Powered Resume & Job Match Analyzer -->
+            <div class="upcoming-card glass-panel glow-hover" data-reveal="bottom">
+              <div class="upcoming-meta">
+                <span class="project-badge aiml-badge"><i class="fa-solid fa-brain"></i> AI / NLP</span>
+                <span class="status-badge planned"><i class="fa-regular fa-clock"></i> Planned</span>
+              </div>
+
+              <h3 class="upcoming-card-title">AI-Powered Resume &amp; Job Match Analyzer</h3>
+
+              <div class="upcoming-problem-box">
+                <div class="problem-header">
+                  <i class="fa-solid fa-circle-question"></i>
+                  <span>Problem Statement</span>
+                </div>
+                <p class="problem-desc">
+                  Analyze resumes and job descriptions using NLP/ML to identify matching skills, missing skills and provide a job-match score.
+                </p>
+              </div>
+
+              <div class="project-tech-tags">
+                <span>Python</span>
+                <span>NLP</span>
+                <span>Machine Learning</span>
+              </div>
+
+              <div class="upcoming-card-footer">
+                <span class="upcoming-stage"><i class="fa-solid fa-lightbulb"></i> Concept &amp; Research</span>
+                <span class="upcoming-indicator-tag planned">Planned</span>
+              </div>
+            </div>
+
+            <!-- PROJECT 2: Student Performance & Early-Risk Prediction System -->
+            <div class="upcoming-card glass-panel glow-hover" data-reveal="bottom">
+              <div class="upcoming-meta">
+                <span class="project-badge aiml-badge"><i class="fa-solid fa-chart-line"></i> Machine Learning</span>
+                <span class="status-badge planned"><i class="fa-regular fa-clock"></i> Planned</span>
+              </div>
+
+              <h3 class="upcoming-card-title">Student Performance &amp; Early-Risk Prediction System</h3>
+
+              <div class="upcoming-problem-box">
+                <div class="problem-header">
+                  <i class="fa-solid fa-circle-question"></i>
+                  <span>Problem Statement</span>
+                </div>
+                <p class="problem-desc">
+                  Analyze academic performance, attendance and learning patterns to identify students who may be at academic risk at an early stage.
+                </p>
+              </div>
+
+              <div class="project-tech-tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Scikit-learn</span>
+                <span>Machine Learning</span>
+              </div>
+
+              <div class="upcoming-card-footer">
+                <span class="upcoming-stage"><i class="fa-solid fa-lightbulb"></i> Concept &amp; Research</span>
+                <span class="upcoming-indicator-tag planned">Planned</span>
+              </div>
+            </div>
+
+            <!-- PROJECT 3: AI-Powered Customer Feedback Analyzer -->
+            <div class="upcoming-card glass-panel glow-hover" data-reveal="bottom">
+              <div class="upcoming-meta">
+                <span class="project-badge aiml-badge"><i class="fa-solid fa-comments"></i> NLP / Sentiment</span>
+                <span class="status-badge planned"><i class="fa-regular fa-clock"></i> Planned</span>
+              </div>
+
+              <h3 class="upcoming-card-title">AI-Powered Customer Feedback Analyzer</h3>
+
+              <div class="upcoming-problem-box">
+                <div class="problem-header">
+                  <i class="fa-solid fa-circle-question"></i>
+                  <span>Problem Statement</span>
+                </div>
+                <p class="problem-desc">
+                  Analyze customer reviews and feedback using NLP to identify sentiment, recurring complaints, important topics and customer trends.
+                </p>
+              </div>
+
+              <div class="project-tech-tags">
+                <span>Python</span>
+                <span>NLP</span>
+                <span>Machine Learning</span>
+              </div>
+
+              <div class="upcoming-card-footer">
+                <span class="upcoming-stage"><i class="fa-solid fa-lightbulb"></i> Concept &amp; Research</span>
+                <span class="upcoming-indicator-tag planned">Planned</span>
+              </div>
+            </div>
+
+            <!-- PROJECT 4: Smart Sales Forecasting & Analytics System -->
+            <div class="upcoming-card glass-panel glow-hover in-progress-card" data-reveal="bottom">
+              <div class="upcoming-meta">
+                <span class="project-badge web-badge"><i class="fa-solid fa-chart-pie"></i> Analytics &amp; ML</span>
+                <span class="status-badge in-progress"><span class="pulse-dot"></span> In Progress</span>
+              </div>
+
+              <h3 class="upcoming-card-title">Smart Sales Forecasting &amp; Analytics System</h3>
+
+              <div class="upcoming-problem-box">
+                <div class="problem-header text-cyan">
+                  <i class="fa-solid fa-spinner fa-spin-pulse"></i>
+                  <span>Problem Statement</span>
+                </div>
+                <p class="problem-desc">
+                  Use historical sales data to forecast future sales trends and provide interactive business insights through an analytics dashboard.
+                </p>
+              </div>
+
+              <div class="project-tech-tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Machine Learning</span>
+                <span>SQL</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="upcoming-card-footer">
+                <span class="upcoming-stage text-cyan"><i class="fa-solid fa-code"></i> Active Development</span>
+                <span class="upcoming-indicator-tag in-progress">In Progress</span>
+              </div>
+            </div>
+
+            <!-- PROJECT 5: Traffic Congestion Prediction System -->
+            <div class="upcoming-card glass-panel glow-hover" data-reveal="bottom">
+              <div class="upcoming-meta">
+                <span class="project-badge aiml-badge"><i class="fa-solid fa-car-side"></i> Machine Learning</span>
+                <span class="status-badge planned"><i class="fa-regular fa-clock"></i> Planned</span>
+              </div>
+
+              <h3 class="upcoming-card-title">Traffic Congestion Prediction System</h3>
+
+              <div class="upcoming-problem-box">
+                <div class="problem-header">
+                  <i class="fa-solid fa-circle-question"></i>
+                  <span>Problem Statement</span>
+                </div>
+                <p class="problem-desc">
+                  Analyze historical traffic, time and environmental data to predict congestion levels and provide useful traffic insights.
+                </p>
+              </div>
+
+              <div class="project-tech-tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Scikit-learn</span>
+                <span>Machine Learning</span>
+              </div>
+
+              <div class="upcoming-card-footer">
+                <span class="upcoming-stage"><i class="fa-solid fa-lightbulb"></i> Concept &amp; Research</span>
+                <span class="upcoming-indicator-tag planned">Planned</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== 7. EDUCATION SECTION ==================== -->
+      <section id="education" class="section education-section">
+        <div class="container">
+          
+          <div class="section-header" data-reveal="top">
+            <span class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Academics</span>
+            <h2 class="section-title">Education</h2>
+            <p class="section-subtitle">Academic foundations and specialized degree coursework</p>
+          </div>
+
+          <div class="education-card glass-panel" data-reveal="bottom">
+            <div class="edu-header">
+              <div class="edu-logo-wrapper">
+                <i class="fa-solid fa-university"></i>
+              </div>
+              <div class="edu-titles">
+                <div class="edu-badges-row">
+                  <div class="edu-status-badge">
+                    <span class="pulse-dot"></span> Currently Pursuing • 2nd Year
+                  </div>
+                  <div class="edu-cgpa-badge">
+                    <i class="fa-solid fa-award"></i>
+                    <span>CGPA: <strong>8.12</strong> / 10.0</span>
+                  </div>
+                </div>
+                <h3 class="edu-degree">B.Tech — Computer Science &amp; Engineering</h3>
+                <h4 class="edu-spec text-gradient">Specialization in Artificial Intelligence &amp; Machine Learning</h4>
+                <p class="edu-institution"><i class="fa-solid fa-location-dot"></i> GLA University, Mathura, Uttar Pradesh</p>
+              </div>
+            </div>
+
+            <div class="edu-body">
+              <h5 class="coursework-title">Relevant Coursework &amp; Key Study Focus:</h5>
+              <div class="coursework-tags">
+                <span><i class="fa-solid fa-check text-emerald"></i> Data Structures &amp; Algorithms</span>
+                <span><i class="fa-solid fa-check text-emerald"></i> Machine Learning Fundamentals</span>
+                <span><i class="fa-solid fa-check text-emerald"></i> Python for Data Science</span>
+                <span><i class="fa-solid fa-check text-emerald"></i> Database Management Systems (DBMS)</span>
+                <span><i class="fa-solid fa-check text-emerald"></i> Object-Oriented Programming (Java/Python)</span>
+                <span><i class="fa-solid fa-check text-emerald"></i> Web Technologies &amp; REST APIs</span>
+                <span><i class="fa-solid fa-check text-emerald"></i> Probability &amp; Applied Statistics</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== 8. CODING / GITHUB SECTION ==================== -->
+      <section id="coding" class="section coding-section">
+        <div class="container">
+          
+          <div class="section-header" data-reveal="top">
+            <span class="section-tag"><i class="fa-solid fa-code-commit"></i> Coding Practice</span>
+            <h2 class="section-title">Building. Learning. Solving.</h2>
+            <p class="section-subtitle">Continuous practice across algorithms, data structures, ML experiments, and web builds</p>
+          </div>
+
+          <div class="coding-dashboard glass-panel" data-reveal="bottom">
+            
+            <!-- Coding Highlights Pillars -->
+            <div class="coding-pillars-grid">
+              <div class="pillar-card">
+                <div class="pillar-icon text-emerald"><i class="devicon-python-plain"></i></div>
+                <h4>Python Practice</h4>
+                <p>Writing algorithmic solutions, data manipulation scripts, and clean reusable modules.</p>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon text-cyan"><i class="fa-solid fa-code"></i></div>
+                <h4>DSA &amp; Problem Solving</h4>
+                <p>Practicing data structures, arrays, strings, searching, sorting, and algorithmic efficiency.</p>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon text-purple"><i class="fa-solid fa-brain"></i></div>
+                <h4>Machine Learning</h4>
+                <p>Experimenting with feature extraction, classification models, model metrics, and notebooks.</p>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon text-blue"><i class="fa-solid fa-laptop-code"></i></div>
+                <h4>Web Development</h4>
+                <p>Building interactive dashboards, API integrations, and modern recruiter-ready interfaces.</p>
+              </div>
+            </div>
+
+            <!-- Interactive GitHub-Style Contribution Simulation Grid -->
+            <div class="github-activity-box">
+              <div class="activity-header">
+                <div class="activity-title">
+                  <i class="fa-brands fa-github"></i>
+                  <span>Activity &amp; Practice Stream</span>
+                </div>
+                <div class="activity-legend">
+                  <span>Less</span>
+                  <span class="square lvl-0"></span>
+                  <span class="square lvl-1"></span>
+                  <span class="square lvl-2"></span>
+                  <span class="square lvl-3"></span>
+                  <span class="square lvl-4"></span>
+                  <span>More</span>
+                </div>
+              </div>
+
+              <!-- Heatmap Cells Grid -->
+              <div class="activity-grid" id="activityGrid" aria-label="Commit Activity Stream">
+                <!-- Dynamically generated realistic grid via JavaScript -->
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="coding-actions">
+              <a href="https://github.com/jaismuhurt-cloud" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-glow">
+                <i class="fa-brands fa-github"></i>
+                <span>Visit My GitHub Profile</span>
+              </a>
+              <a href="https://www.linkedin.com/in/muhurt-jaiswal-a20527388/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <i class="fa-brands fa-linkedin"></i>
+                <span>Connect on LinkedIn</span>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== 9. CONTACT SECTION ==================== -->
+      <section id="contact" class="section contact-section">
+        <div class="container">
+          
+          <div class="section-header" data-reveal="top">
+            <span class="section-tag"><i class="fa-solid fa-paper-plane"></i> Get In Touch</span>
+            <h2 class="section-title">Let's Build Something Together.</h2>
+            <p class="section-subtitle">Have an idea, project, internship opportunity, or just want to connect? I'd love to hear from you.</p>
+          </div>
+
+          <div class="contact-grid">
+            
+            <!-- Contact Info Card -->
+            <div class="contact-info-card glass-panel" data-reveal="left">
+              <h3 class="contact-info-title">Let's Connect</h3>
+              <p class="contact-info-text">
+                I am actively open to internship opportunities, AI/ML projects, collaborative coding, and networking with fellow engineers and recruiters.
+              </p>
+
+              <!-- Quick Email Copy Widget -->
+              <div class="email-copy-box">
+                <div class="email-details">
+                  <span class="email-label">DIRECT EMAIL</span>
+                  <a href="mailto:jaismuhurt@gmail.com" class="email-link" title="Click to send email directly via default mail app">
+                    <span class="email-address" id="myEmailText">jaismuhurt@gmail.com</span>
+                  </a>
+                </div>
+                <button class="btn-copy-email" id="copyEmailBtn" aria-label="Copy email address" title="Copy Email">
+                  <i class="fa-regular fa-copy"></i>
+                  <span id="copyEmailLabel">Copy</span>
+                </button>
+              </div>
+
+              <div class="contact-items-list">
+                <div class="contact-item">
+                  <div class="item-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                  <div>
+                    <span class="item-label">University</span>
+                    <span class="item-value">GLA University, Mathura</span>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="item-icon"><i class="fa-solid fa-award text-emerald"></i></div>
+                  <div>
+                    <span class="item-label">Academic Record</span>
+                    <span class="item-value">B.Tech CSE (AI &amp; ML) • CGPA: 8.12</span>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="item-icon"><i class="fa-solid fa-clock"></i></div>
+                  <div>
+                    <span class="item-label">Response Time</span>
+                    <span class="item-value">Within 24 Hours</span>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="item-icon"><i class="fa-solid fa-circle-check text-emerald"></i></div>
+                  <div>
+                    <span class="item-label">Availability</span>
+                    <span class="item-value text-emerald">Open for Opportunities</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Social Links -->
+              <div class="contact-socials">
+                <span class="contact-socials-title">Follow / Find Me:</span>
+                <div class="contact-social-icons">
+                  <a href="https://github.com/jaismuhurt-cloud" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub" title="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                  <a href="https://www.linkedin.com/in/muhurt-jaiswal-a20527388/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                  <a href="mailto:jaismuhurt@gmail.com" class="social-icon" aria-label="Email" title="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-card glass-panel" data-reveal="right">
+              <form id="contactForm" class="contact-form" novalidate>
+                
+                <div class="form-group">
+                  <label for="userName" class="form-label">Your Name <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <i class="fa-regular fa-user input-icon"></i>
+                    <input type="text" id="userName" name="name" class="form-control" placeholder="e.g. John Doe" required>
+                  </div>
+                  <span class="error-msg" id="nameError">Please enter your name</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="userEmail" class="form-label">Your Email <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <i class="fa-regular fa-envelope input-icon"></i>
+                    <input type="email" id="userEmail" name="email" class="form-control" placeholder="e.g. john@example.com" required>
+                  </div>
+                  <span class="error-msg" id="emailError">Please enter a valid email address</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="userSubject" class="form-label">Subject / Purpose</label>
+                  <div class="input-wrapper">
+                    <i class="fa-regular fa-comment-dots input-icon"></i>
+                    <input type="text" id="userSubject" name="subject" class="form-control" placeholder="e.g. Internship Opportunity / Project Collaboration">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="userMessage" class="form-label">Message <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <textarea id="userMessage" name="message" class="form-control textarea" rows="5" placeholder="Hi Muhurt, I came across your portfolio and would like to talk about..." required></textarea>
+                  </div>
+                  <span class="error-msg" id="messageError">Please enter your message (min. 10 characters)</span>
+                </div>
+
+                <button type="submit" id="submitFormBtn" class="btn btn-primary btn-glow btn-block">
+                  <span>Send Message</span>
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+              </form>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="container footer-container">
+        
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo">
+              <span class="brand-monogram">MJ</span>
+              <span class="brand-name">Muhurt Jaiswal</span>
+            </a>
+            <p class="footer-tagline">B.Tech CSE (AI &amp; ML) • GLA University • CGPA: 8.12</p>
+          </div>
+
+          <div class="footer-nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#upcoming-projects">Upcoming Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <div class="footer-socials">
+            <a href="https://github.com/jaismuhurt-cloud" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub" title="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/muhurt-jaiswal-a20527388/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:jaismuhurt@gmail.com" class="social-icon" aria-label="Email" title="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright-text">
+            &copy; 2026 <strong>Muhurt Jaiswal</strong>. Built with curiosity &amp; code.
+          </p>
+          
+          <button id="backToTopBtn" class="back-to-top" aria-label="Scroll to top of page" title="Back to top">
+            <i class="fa-solid fa-arrow-up"></i>
+          </button>
+        </div>
+
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+  <div id="projectModal" class="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog glass-panel">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-content" id="modalContent">
+        <!-- Injected via JavaScript based on clicked project -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CERTIFICATE LIGHTBOX MODAL ==================== -->
+  <div id="certLightboxModal" class="cert-lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="certLightboxBackdrop"></div>
+    <div class="cert-lightbox-dialog glass-panel">
+      <button class="modal-close-btn" id="certLightboxCloseBtn" aria-label="Close certificate lightbox">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="cert-lightbox-header">
+        <h3 id="certLightboxTitle" class="cert-lightbox-title">Certificate</h3>
+        <a id="certLightboxOpenTab" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Open in New Tab
+        </a>
+      </div>
+      <div class="cert-lightbox-body">
+        <img id="certLightboxImg" src="" alt="Certificate Preview" class="cert-lightbox-img">
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastNotification" class="toast-notification" role="alert" aria-live="assertive">
+    <i class="fa-solid fa-circle-check toast-icon"></i>
+    <div class="toast-body">
+      <span class="toast-title" id="toastTitle">Success</span>
+      <span class="toast-desc" id="toastDesc">Message sent successfully!</span>
+    </div>
+  </div>
+
+  <!-- Vanilla JavaScript File -->
+  <script src="js/script.js"></script>
+  <script>
+    // Ensure rotating hero tagline is initialized immediately
+    if (typeof initHeroTagline === 'function') {
+      initHeroTagline();
+    }
+  </script>
+</body>
+</html>

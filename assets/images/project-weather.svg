@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1224"/>
+      <stop offset="100%" stop-color="#050913"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="360" rx="12" fill="url(#bgGrad3)"/>
+  
+  <!-- Isobars / Atmospheric lines -->
+  <g stroke="#1e293b" stroke-width="0.8" opacity="0.6">
+    <ellipse cx="300" cy="180" rx="220" ry="110" fill="none" stroke-dasharray="3,3"/>
+    <ellipse cx="300" cy="180" rx="140" ry="70" fill="none"/>
+  </g>
+
+  <!-- Window Frame -->
+  <rect x="25" y="25" width="550" height="310" rx="10" fill="#0c1527" fill-opacity="0.9" stroke="#1e293b" stroke-width="1.5"/>
+  
+  <!-- Window Header -->
+  <circle cx="45" cy="45" r="4.5" fill="#ef4444" opacity="0.8"/>
+  <circle cx="60" cy="45" r="4.5" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="75" cy="45" r="4.5" fill="#10b981" opacity="0.8"/>
+  <text x="100" y="49" fill="#94a3b8" font-family="'Space Grotesk', monospace" font-size="11" font-weight="600">WEATHER_RADAR // OPENWEATHER_API_v2.5</text>
+  <rect x="455" y="37" width="100" height="18" rx="9" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-width="0.8"/>
+  <text x="505" y="49" fill="#38bdf8" font-family="'Space Grotesk', monospace" font-size="9" text-anchor="middle" font-weight="700">● REALTIME API</text>
+
+  <!-- Main Hero Card: Current City & Temp -->
+  <g transform="translate(45, 75)">
+    <rect x="0" y="0" width="280" height="235" rx="8" fill="#111c33" stroke="#1e293b"/>
+    
+    <!-- City Search pill -->
+    <rect x="15" y="15" width="250" height="32" rx="16" fill="#090e1c" stroke="#1e293b"/>
+    <text x="35" y="35" fill="#64748b" font-family="'Inter', sans-serif" font-size="10">🔍 Search location (e.g. London, Tokyo)...</text>
+
+    <!-- Location & Status -->
+    <text x="20" y="78" fill="#f8fafc" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700">New Delhi, IN</text>
+    <text x="20" y="96" fill="#38bdf8" font-family="'Inter', sans-serif" font-size="11" font-weight="500">Scattered Clouds • Air Quality: Moderate</text>
+
+    <!-- Temperature Display -->
+    <g transform="translate(20, 110)">
+      <circle cx="28" cy="28" r="22" fill="url(#sunGrad)"/>
+      <path d="M 25 15 C 32 15 38 20 40 26 C 45 27 49 32 48 37 C 48 42 43 45 37 45 L 20 45 C 14 45 10 40 10 35 C 10 30 14 26 19 25 C 20 19 25 15 25 15 Z" fill="#e2e8f0" opacity="0.9"/>
+      
+      <text x="65" y="38" fill="#ffffff" font-family="'Space Grotesk', sans-serif" font-size="38" font-weight="800">28°C</text>
+    </g>
+
+    <!-- Atmospheric 4 Metrics Grid -->
+    <g transform="translate(15, 175)">
+      <rect x="0" y="0" width="120" height="45" rx="6" fill="#0a1020" stroke="#1e293b"/>
+      <text x="10" y="16" fill="#64748b" font-family="'Inter', sans-serif" font-size="8">HUMIDITY</text>
+      <text x="10" y="36" fill="#38bdf8" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">62%</text>
+
+      <rect x="130" y="0" width="120" height="45" rx="6" fill="#0a1020" stroke="#1e293b"/>
+      <text x="10" y="16" fill="#64748b" font-family="'Inter', sans-serif" font-size="8">WIND SPEED</text>
+      <text x="10" y="36" fill="#10b981" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">14.2 km/h</text>
+    </g>
+  </g>
+
+  <!-- Right: 5-Day Forecast Stream -->
+  <g transform="translate(340, 75)">
+    <rect x="0" y="0" width="215" height="235" rx="8" fill="#111c33" stroke="#1e293b"/>
+    <text x="14" y="24" fill="#94a3b8" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="600">5-Day API Forecast Feed</text>
+
+    <!-- Day 1 -->
+    <g transform="translate(14, 38)">
+      <rect x="0" y="0" width="187" height="32" rx="6" fill="#0a1020" stroke="#1e293b"/>
+      <text x="12" y="20" fill="#e2e8f0" font-family="'Inter', sans-serif" font-size="10" font-weight="600">Mon</text>
+      <circle cx="80" cy="16" r="6" fill="#fbbf24"/>
+      <text x="175" y="20" fill="#38bdf8" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" text-anchor="end">29° / 20°</text>
+    </g>
+
+    <!-- Day 2 -->
+    <g transform="translate(14, 76)">
+      <rect x="0" y="0" width="187" height="32" rx="6" fill="#0a1020" stroke="#1e293b"/>
+      <text x="12" y="20" fill="#e2e8f0" font-family="'Inter', sans-serif" font-size="10" font-weight="600">Tue</text>
+      <circle cx="80" cy="16" r="6" fill="#38bdf8"/>
+      <text x="175" y="20" fill="#38bdf8" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" text-anchor="end">26° / 18°</text>
+    </g>
+
+    <!-- Day 3 -->
+    <g transform="translate(14, 114)">
+      <rect x="0" y="0" width="187" height="32" rx="6" fill="#0a1020" stroke="#1e293b"/>
+      <text x="12" y="20" fill="#e2e8f0" font-family="'Inter', sans-serif" font-size="10" font-weight="600">Wed</text>
+      <circle cx="80" cy="16" r="6" fill="#fbbf24"/>
+      <text x="175" y="20" fill="#38bdf8" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" text-anchor="end">31° / 21°</text>
+    </g>
+
+    <!-- Day 4 -->
+    <g transform="translate(14, 152)">
+      <rect x="0" y="0" width="187" height="32" rx="6" fill="#0a1020" stroke="#1e293b"/>
+      <text x="12" y="20" fill="#e2e8f0" font-family="'Inter', sans-serif" font-size="10" font-weight="600">Thu</text>
+      <circle cx="80" cy="16" r="6" fill="#94a3b8"/>
+      <text x="175" y="20" fill="#38bdf8" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" text-anchor="end">27° / 19°</text>
+    </g>
+
+    <!-- Tech tag -->
+    <rect x="14" y="195" width="187" height="26" rx="4" fill="#090d18" stroke="#1e293b"/>
+    <text x="107" y="212" fill="#64748b" font-family="'Space Grotesk', monospace" font-size="9" text-anchor="middle">Async Fetch • Geolocation API</text>
+  </g>
+</svg>

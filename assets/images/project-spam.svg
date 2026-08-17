@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e1320"/>
+      <stop offset="100%" stop-color="#060910"/>
+    </linearGradient>
+    <linearGradient id="mlGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="spamTag" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="hamTag" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="360" rx="12" fill="url(#bgGrad2)"/>
+  
+  <!-- Circuit & Node Grid -->
+  <g stroke="#1e293b" stroke-width="0.8" opacity="0.5">
+    <circle cx="150" cy="180" r="70" fill="none" stroke-dasharray="4,4"/>
+    <circle cx="450" cy="180" r="70" fill="none" stroke-dasharray="4,4"/>
+    <line x1="20" y1="90" x2="580" y2="90"/>
+    <line x1="20" y1="270" x2="580" y2="270"/>
+  </g>
+
+  <!-- Main Window Frame -->
+  <rect x="25" y="25" width="550" height="310" rx="10" fill="#0d1424" fill-opacity="0.9" stroke="#1e293b" stroke-width="1.5"/>
+  
+  <!-- Window Header -->
+  <circle cx="45" cy="45" r="4.5" fill="#ef4444" opacity="0.8"/>
+  <circle cx="60" cy="45" r="4.5" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="75" cy="45" r="4.5" fill="#10b981" opacity="0.8"/>
+  <text x="100" y="49" fill="#94a3b8" font-family="'Space Grotesk', monospace" font-size="11" font-weight="600">AI_PIPELINE // TF-IDF_NLP_CLASSIFIER.py</text>
+  <rect x="445" y="37" width="110" height="18" rx="9" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-width="0.8"/>
+  <text x="500" y="49" fill="#06b6d4" font-family="'Space Grotesk', monospace" font-size="9" text-anchor="middle" font-weight="700">MODEL ACC: 98.4%</text>
+
+  <!-- Left: Input & Tokenizer -->
+  <g transform="translate(45, 75)">
+    <rect x="0" y="0" width="220" height="235" rx="8" fill="#131c31" stroke="#1e293b"/>
+    <text x="14" y="24" fill="#94a3b8" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="600">Email Text &amp; Token Stream</text>
+    
+    <!-- Code Box -->
+    <rect x="12" y="36" width="196" height="78" rx="6" fill="#090d18" stroke="#1e293b"/>
+    <text x="20" y="54" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="9.5">&gt; raw_email = """</text>
+    <text x="20" y="70" fill="#f43f5e" font-family="'JetBrains Mono', monospace" font-size="9.5">  "URGENT: Claim $5000 bonus</text>
+    <text x="20" y="86" fill="#f43f5e" font-family="'JetBrains Mono', monospace" font-size="9.5">   prize instantly click here!"</text>
+    <text x="20" y="102" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="9.5">&gt; tokens = preprocess(text)</text>
+
+    <!-- Preprocessing Steps -->
+    <text x="14" y="132" fill="#64748b" font-family="'Inter', sans-serif" font-size="9.5" font-weight="600">FEATURE EXTRACTION</text>
+    
+    <rect x="12" y="142" width="196" height="32" rx="4" fill="#0b1120" stroke="#1e293b"/>
+    <text x="20" y="162" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="9">vectorizer = TfidfVectorizer()</text>
+    
+    <rect x="12" y="180" width="196" height="32" rx="4" fill="#0b1120" stroke="#1e293b"/>
+    <text x="20" y="200" fill="#06b6d4" font-family="'JetBrains Mono', monospace" font-size="9">X_features = (1, 4520) sparse</text>
+
+    <text x="14" y="224" fill="#64748b" font-family="'Space Grotesk', monospace" font-size="8.5">NLTK • Stemming • Stopwords</text>
+  </g>
+
+  <!-- Middle: Neural Connection Line -->
+  <g stroke="#10b981" stroke-width="2" stroke-dasharray="4,4">
+    <line x1="265" y1="190" x2="310" y2="190"/>
+  </g>
+  <circle cx="288" cy="190" r="4" fill="#10b981"/>
+
+  <!-- Right: ML Inference & Streamlit UI Output -->
+  <g transform="translate(315, 75)">
+    <rect x="0" y="0" width="240" height="235" rx="8" fill="#131c31" stroke="#1e293b"/>
+    <text x="14" y="24" fill="#94a3b8" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="600">Streamlit ML Inference</text>
+
+    <!-- Classification Output Banner -->
+    <rect x="14" y="38" width="212" height="65" rx="6" fill="url(#spamTag)" fill-opacity="0.15" stroke="#ef4444" stroke-width="1.2"/>
+    <circle cx="34" cy="70" r="12" fill="#ef4444" fill-opacity="0.3"/>
+    <text x="34" y="75" fill="#ef4444" font-family="'Inter', sans-serif" font-size="14" font-weight="900" text-anchor="middle">!</text>
+    <text x="56" y="62" fill="#f87171" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700">CLASSIFIED: SPAM</text>
+    <text x="56" y="80" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="9.5">Confidence Level: 99.12%</text>
+
+    <!-- Metrics -->
+    <text x="14" y="124" fill="#64748b" font-family="'Inter', sans-serif" font-size="9.5" font-weight="600">PERFORMANCE METRICS</text>
+    
+    <g transform="translate(14, 134)">
+      <!-- Precision -->
+      <rect x="0" y="0" width="100" height="38" rx="4" fill="#090d18" stroke="#1e293b"/>
+      <text x="8" y="14" fill="#64748b" font-family="'Inter', sans-serif" font-size="8">PRECISION</text>
+      <text x="8" y="30" fill="#10b981" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700">0.99</text>
+
+      <!-- Recall -->
+      <rect x="112" y="0" width="100" height="38" rx="4" fill="#090d18" stroke="#1e293b"/>
+      <text x="8" y="14" fill="#64748b" font-family="'Inter', sans-serif" font-size="8">F1-SCORE</text>
+      <text x="8" y="30" fill="#06b6d4" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700">0.98</text>
+    </g>
+
+    <!-- Model pipeline info -->
+    <rect x="14" y="184" width="212" height="38" rx="4" fill="#090d18" stroke="#1e293b"/>
+    <text x="24" y="200" fill="#a855f7" font-family="'JetBrains Mono', monospace" font-size="9">model = joblib.load('spam.pkl')</text>
+    <text x="24" y="214" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="8">MultinomialNB • Scikit-learn</text>
+  </g>
+</svg>
